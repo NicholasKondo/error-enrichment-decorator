@@ -1,6 +1,6 @@
 {
   "name": "error-enrichment-decorator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Adds context metadata to errors without altering their class.",
   "type": "module",
   "main": "src/index.js",
